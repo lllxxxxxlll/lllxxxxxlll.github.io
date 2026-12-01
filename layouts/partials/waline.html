@@ -1,0 +1,41 @@
+{{ $client := "https://unpkg.com/@waline/client@3.16.3/dist/" }}
+<link rel="stylesheet" href="{{ $client }}waline.css">
+<section class="article-comments" aria-labelledby="article-comments-heading">
+  <h2 id="article-comments-heading">留言</h2>
+  <div id="waline" data-server-url="{{ .serverURL }}" data-path="{{ .path }}">
+    <p class="article-comments-status" role="status">加载评论中…</p>
+    <noscript><p class="article-comments-status">请启用 JavaScript 查看评论。</p></noscript>
+  </div>
+</section>
+<script type="module">
+  const comments = document.getElementById('waline');
+
+  try {
+    const { init } = await import({{ printf "%swaline.js" $client }});
+    init({
+      el: comments,
+      serverURL: comments.dataset.serverUrl,
+      path: comments.dataset.path,
+      lang: 'zh-CN',
+      pageview: true,
+      reaction: ['https://unpkg.com/@waline/emojis@1.1.0/tieba/tieba_agree.png'],
+      login: 'disable',
+      meta: ['nick'],
+      requiredMeta: ['nick'],
+      emoji: false,
+      imageUploader: false,
+      search: false,
+      locale: {
+        placeholder: '欢迎分享你的想法。',
+        reactionTitle: '这篇文章有帮助吗？',
+        reaction0: '点赞'
+      }
+    });
+  } catch {
+    const status = document.createElement('p');
+    status.className = 'article-comments-status';
+    status.setAttribute('role', 'status');
+    status.textContent = '评论区暂时无法加载，请稍后重试。';
+    comments.replaceChildren(status);
+  }
+</script>

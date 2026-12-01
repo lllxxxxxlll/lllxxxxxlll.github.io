@@ -29,3 +29,31 @@
 .learning-note-context{max-width:740px;margin:0 0 22px;padding:16px 20px;border-left:3px solid var(--red);background:var(--soft)}
 .learning-note-context>a{color:var(--red);font-weight:700;font-size:14px}.learning-note-context p{margin:4px 0 0;color:var(--muted);font-size:14px;line-height:1.8}
 .learning-note-toc{max-width:740px;margin:0 0 32px;padding:14px 20px;border:1px solid var(--line);background:var(--paper);font-size:14px}.learning-note-toc summary{cursor:pointer;font-weight:700}.learning-note-toc nav{margin-top:12px}.learning-note-toc ul{padding-left:1.4em}.learning-note-toc a:hover{color:var(--red)}
+
+.article-meta {
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+
+.article-comments {
+  --waline-theme-color: #ad392e;
+  --waline-active-color: var(--red);
+  --waline-color: var(--ink);
+  --waline-bg-color: var(--paper);
+  --waline-bg-color-hover: var(--soft);
+  --waline-border-color: var(--line);
+  max-width: 740px;
+  margin-top: 48px;
+}
+
+.article-comments h2 {
+  margin: 0 0 16px;
+  font-size: 26px;
+  line-height: 1.4;
+}
+
+.article-comments-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}

@@ -18,6 +18,7 @@ enableRobotsTXT = true
   description = "Gfit 的个人博客：记录 AI 基础设施、分布式系统、并行计算的学习与实践，也分享成长和生活。"
   github = "https://github.com/lllxxxxxlll"
   email = "3108827314@qq.com"
+  waline_server_url = "https://gfit-waline.lxxd9108.workers.dev"
 
 [markup]
   [markup.goldmark.renderer]
