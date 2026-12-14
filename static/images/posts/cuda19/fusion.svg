@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="345" viewBox="0 0 740 345" role="img"><title>三种规模下 Bias Add 与 ReLU 融合的五次复测</title><rect x=".5" y=".5" width="739" height="344" rx="6" fill="#fffefa" stroke="#ced5cd"/>
+<defs><marker id="m0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#586560"/></marker><marker id="m1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#b63d31"/></marker><marker id="m2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#17665c"/></marker></defs>
+<text x="24" y="34" text-anchor="start" font-size="19" font-weight="700" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">分开执行耗时 / 融合耗时</text>
+<text x="716" y="34" text-anchor="end" font-size="14" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">每个点代表一次复测，按轮次从上到下排列</text>
+<path d="M145 55 V285" stroke="#ced5cd" fill="none" stroke-width="1.3" />
+<text x="145" y="309" text-anchor="middle" font-size="15" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">0×</text>
+<path d="M282 55 V285" stroke="#b63d31" fill="none" stroke-width="1.3"  stroke-dasharray="4 4"/>
+<text x="282" y="309" text-anchor="middle" font-size="15" font-weight="400" fill="#b63d31" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">1×</text>
+<path d="M419 55 V285" stroke="#ced5cd" fill="none" stroke-width="1.3" />
+<text x="419" y="309" text-anchor="middle" font-size="15" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">2×</text>
+<path d="M556 55 V285" stroke="#ced5cd" fill="none" stroke-width="1.3" />
+<text x="556" y="309" text-anchor="middle" font-size="15" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">3×</text>
+<path d="M693 55 V285" stroke="#ced5cd" fill="none" stroke-width="1.3" />
+<text x="693" y="309" text-anchor="middle" font-size="15" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">4×</text>
+<text x="22" y="98" text-anchor="start" font-size="16" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">1 × 1024</text>
+<path d="M145 130 H693" stroke="#ced5cd" fill="none" stroke-width="0.7" />
+<circle cx="680.826" cy="69" r="4.8" fill="#17665c"><title>1x1024 / 1 / 3.91114×</title></circle>
+<circle cx="404.501" cy="81" r="4.8" fill="#17665c"><title>1x1024 / 2 / 1.89417×</title></circle>
+<circle cx="449.673" cy="93" r="4.8" fill="#17665c"><title>1x1024 / 3 / 2.22389×</title></circle>
+<circle cx="456.578" cy="105" r="4.8" fill="#17665c"><title>1x1024 / 4 / 2.27429×</title></circle>
+<circle cx="393.696" cy="117" r="4.8" fill="#17665c"><title>1x1024 / 5 / 1.8153×</title></circle>
+<text x="22" y="175" text-anchor="start" font-size="16" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">1024 × 1024</text>
+<path d="M145 207 H693" stroke="#ced5cd" fill="none" stroke-width="0.7" />
+<circle cx="308.767" cy="146" r="4.8" fill="#17665c"><title>1024x1024 / 1 / 1.19538×</title></circle>
+<circle cx="485.531" cy="158" r="4.8" fill="#17665c"><title>1024x1024 / 2 / 2.48563×</title></circle>
+<circle cx="429.126" cy="170" r="4.8" fill="#17665c"><title>1024x1024 / 3 / 2.07391×</title></circle>
+<circle cx="688.369" cy="182" r="4.8" fill="#17665c"><title>1024x1024 / 4 / 3.9662×</title></circle>
+<circle cx="297.476" cy="194" r="4.8" fill="#17665c"><title>1024x1024 / 5 / 1.11296×</title></circle>
+<text x="22" y="252" text-anchor="start" font-size="16" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">4096 × 4096</text>
+<path d="M145 284 H693" stroke="#ced5cd" fill="none" stroke-width="0.7" />
+<circle cx="419.121" cy="223" r="4.8" fill="#17665c"><title>4096x4096 / 1 / 2.00088×</title></circle>
+<circle cx="391.267" cy="235" r="4.8" fill="#17665c"><title>4096x4096 / 2 / 1.79757×</title></circle>
+<circle cx="419.153" cy="247" r="4.8" fill="#17665c"><title>4096x4096 / 3 / 2.00112×</title></circle>
+<circle cx="418.549" cy="259" r="4.8" fill="#17665c"><title>4096x4096 / 4 / 1.99671×</title></circle>
+<circle cx="419.412" cy="271" r="4.8" fill="#17665c"><title>4096x4096 / 5 / 2.00301×</title></circle>
+<text x="370" y="333" text-anchor="middle" font-size="14" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">1× 表示两种写法耗时相同。首测另列在表中。</text>
+</svg>

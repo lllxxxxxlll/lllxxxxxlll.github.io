@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="312" viewBox="0 0 740 312" role="img"><title>C[3,18] 的两个相邻乘积</title><rect x=".5" y=".5" width="739" height="311" rx="6" fill="#fffefa" stroke="#ced5cd"/>
+<defs><marker id="m0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#586560"/></marker><marker id="m1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#b63d31"/></marker><marker id="m2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#17665c"/></marker></defs>
+<text x="26" y="34" text-anchor="start" font-size="19" font-weight="700" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">C[3,18]   ·   base = 16，K 方向取 16 到 31</text>
+<text x="122" y="72" text-anchor="middle" font-size="16" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">搬运 A 的线程</text>
+<text x="370" y="72" text-anchor="middle" font-size="16" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">累加到同一结果</text>
+<text x="618" y="72" text-anchor="middle" font-size="16" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">搬运 B 的线程</text>
+<rect x="28" y="91" width="188" height="65" fill="#fae8e1" stroke="none" rx="5"/>
+<text x="122" y="117" text-anchor="middle" font-size="19" font-weight="700" fill="#b63d31" font-family="Consolas,monospace">(2,3)</text>
+<text x="122" y="140" text-anchor="middle" font-size="17" font-weight="400" fill="#212a27" font-family="Consolas,monospace">A[3,18]</text>
+<rect x="524" y="91" width="188" height="65" fill="#eef1eb" stroke="none" rx="5"/>
+<text x="618" y="117" text-anchor="middle" font-size="19" font-weight="700" fill="#212a27" font-family="Consolas,monospace">(2,2)</text>
+<text x="618" y="140" text-anchor="middle" font-size="17" font-weight="400" fill="#212a27" font-family="Consolas,monospace">B[18,18]</text>
+<rect x="259" y="91" width="222" height="65" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="370" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">K 下标 18</text>
+<text x="370" y="141" text-anchor="middle" font-size="16" font-weight="400" fill="#212a27" font-family="Consolas,monospace">a[3][2] × b[2][2]</text>
+<path d="M219 124 L255 124" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<path d="M521 124 L485 124" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<rect x="28" y="174" width="188" height="65" fill="#eef1eb" stroke="none" rx="5"/>
+<text x="122" y="200" text-anchor="middle" font-size="19" font-weight="700" fill="#212a27" font-family="Consolas,monospace">(3,3)</text>
+<text x="122" y="223" text-anchor="middle" font-size="17" font-weight="400" fill="#212a27" font-family="Consolas,monospace">A[3,19]</text>
+<rect x="524" y="174" width="188" height="65" fill="#fae8e1" stroke="none" rx="5"/>
+<text x="618" y="200" text-anchor="middle" font-size="19" font-weight="700" fill="#b63d31" font-family="Consolas,monospace">(2,3)</text>
+<text x="618" y="223" text-anchor="middle" font-size="17" font-weight="400" fill="#212a27" font-family="Consolas,monospace">B[19,18]</text>
+<rect x="259" y="174" width="222" height="65" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="370" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">K 下标 19</text>
+<text x="370" y="224" text-anchor="middle" font-size="16" font-weight="400" fill="#212a27" font-family="Consolas,monospace">a[3][3] × b[3][2]</text>
+<path d="M219 207 L255 207" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<path d="M521 207 L485 207" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<text x="370" y="282" text-anchor="middle" font-size="16" font-weight="600" fill="#b63d31" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">红色标记同一个线程。它搬来的两个值，分别用在两次乘法里。</text>
+</svg>

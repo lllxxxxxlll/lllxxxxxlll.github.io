@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="302" viewBox="0 0 740 302" role="img"><title>双缓冲的事件与复用顺序</title><rect x=".5" y=".5" width="739" height="301" rx="6" fill="#fffefa" stroke="#ced5cd"/>
+<defs><marker id="m0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#586560"/></marker><marker id="m1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#b63d31"/></marker><marker id="m2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#17665c"/></marker></defs>
+<text x="24" y="34" text-anchor="start" font-size="19" font-weight="700" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">两套槽位轮流使用</text>
+<text x="714" y="34" text-anchor="end" font-size="14" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">仅表示先后依赖，长度不代表用时</text>
+<text x="29" y="87" text-anchor="start" font-size="16" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">CPU</text>
+<path d="M91 81 L710 81" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<text x="29" y="158" text-anchor="start" font-size="16" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">流 0</text>
+<path d="M91 152 L710 152" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<text x="29" y="229" text-anchor="start" font-size="16" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">流 1</text>
+<path d="M91 223 L710 223" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<rect x="91" y="62" width="60" height="38" fill="#eef1eb" stroke="none" rx="5"/>
+<text x="121.0" y="87" text-anchor="middle" font-size="15" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">填 0</text>
+<rect x="173" y="62" width="60" height="38" fill="#eef1eb" stroke="none" rx="5"/>
+<text x="203.0" y="87" text-anchor="middle" font-size="15" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">填 1</text>
+<rect x="495" y="62" width="60" height="38" fill="#eef1eb" stroke="none" rx="5"/>
+<text x="525.0" y="87" text-anchor="middle" font-size="15" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">填 2</text>
+<rect x="353" y="62" width="127" height="38" fill="#fae8e1" stroke="none" rx="5"/>
+<text x="416.5" y="87" text-anchor="middle" font-size="15" font-weight="600" fill="#b63d31" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">等事件，取出 0</text>
+<rect x="122" y="133" width="61" height="38" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="152.5" y="158" text-anchor="middle" font-size="15" font-weight="600" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">上传</text>
+<rect x="187" y="133" width="61" height="38" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="217.5" y="158" text-anchor="middle" font-size="15" font-weight="600" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">加 7</text>
+<rect x="252" y="133" width="61" height="38" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="282.5" y="158" text-anchor="middle" font-size="15" font-weight="600" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">下载</text>
+<rect x="317" y="133" width="88" height="38" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="361.0" y="158" text-anchor="middle" font-size="15" font-weight="600" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">记录事件</text>
+<path d="M122 101 L122 130" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<rect x="202" y="204" width="61" height="38" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="232.5" y="229" text-anchor="middle" font-size="15" font-weight="600" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">上传</text>
+<rect x="267" y="204" width="61" height="38" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="297.5" y="229" text-anchor="middle" font-size="15" font-weight="600" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">加 7</text>
+<rect x="332" y="204" width="61" height="38" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="362.5" y="229" text-anchor="middle" font-size="15" font-weight="600" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">下载</text>
+<rect x="397" y="204" width="88" height="38" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="441.0" y="229" text-anchor="middle" font-size="15" font-weight="600" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">记录事件</text>
+<path d="M202 172 L202 201" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<path d="M203 101 V128 H184 V172 H202" stroke="#586560" fill="none" stroke-width="1.4" />
+<path d="M362 133 V116 H415 V103" stroke="#b63d31" fill="none" stroke-width="1.7" marker-end="url(#m1)"/>
+<path d="M525 101 L525 130" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<rect x="518" y="133" width="151" height="38" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="593.5" y="158" text-anchor="middle" font-size="15" font-weight="600" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">处理第 2 组</text>
+<text x="370" y="278" text-anchor="middle" font-size="16" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">第 2 组复用第 0 组的槽位。第 1 组有自己的完成事件。</text>
+</svg>

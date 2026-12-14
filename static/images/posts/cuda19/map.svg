@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="623" viewBox="0 0 740 623" role="img"><title>从 Y[3,18] 回溯输入、协作和缓冲区的生命周期</title><rect x=".5" y=".5" width="739" height="622" rx="6" fill="#fffefa" stroke="#ced5cd"/>
+<defs><marker id="m0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#586560"/></marker><marker id="m1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#b63d31"/></marker><marker id="m2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#17665c"/></marker></defs>
+<rect x="193" y="21" width="354" height="51" fill="#212a27" stroke="none" rx="5"/>
+<text x="370" y="53" text-anchor="middle" font-size="21" font-weight="700" fill="#fffefa" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">Y[3,18] 依赖哪些输入？</text>
+<path d="M370 72 V87 H130 V126" stroke="#586560" fill="none" stroke-width="1.5" marker-end="url(#m0)"/>
+<text x="139" y="110" text-anchor="start" font-size="15" font-weight="500" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">找到地址</text>
+<path d="M370 72 V87 H370 V126" stroke="#586560" fill="none" stroke-width="1.5" marker-end="url(#m0)"/>
+<text x="379" y="110" text-anchor="start" font-size="15" font-weight="500" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">找到生产者</text>
+<path d="M370 72 V87 H610 V126" stroke="#586560" fill="none" stroke-width="1.5" marker-end="url(#m0)"/>
+<text x="601" y="110" text-anchor="end" font-size="15" font-weight="500" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">找到最后的读者</text>
+<rect x="19" y="130" width="222" height="68" fill="#eef1eb" stroke="none" rx="5"/>
+<text x="130" y="157" text-anchor="middle" font-size="18" font-weight="700" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">逻辑坐标与步长</text>
+<text x="130" y="181" text-anchor="middle" font-size="14" font-weight="400" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">矩阵视图 · cuBLAS</text>
+<path d="M130 198 L130 242" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<text x="141" y="225" text-anchor="start" font-size="14" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">按 lane 展开</text>
+<rect x="19" y="246" width="222" height="68" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="130" y="273" text-anchor="middle" font-size="18" font-weight="700" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">相邻线程的地址</text>
+<text x="130" y="297" text-anchor="middle" font-size="14" font-weight="400" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">全局内存段 · 共享内存 bank</text>
+<path d="M130 314 L130 358" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<text x="141" y="341" text-anchor="start" font-size="14" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">改变访问分布</text>
+<rect x="19" y="362" width="222" height="68" fill="#fae8e1" stroke="none" rx="5"/>
+<text x="130" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#b63d31" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">调整布局</text>
+<text x="130" y="413" text-anchor="middle" font-size="14" font-weight="400" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">分块转置 · 行尾填充</text>
+<text x="130" y="458" text-anchor="middle" font-size="15" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">A[3,19] 在偏移 118</text>
+<path d="M130 471 V493 H370" stroke="#586560" fill="none" stroke-width="1.5" />
+<rect x="259" y="130" width="222" height="68" fill="#eef1eb" stroke="none" rx="5"/>
+<text x="370" y="157" text-anchor="middle" font-size="18" font-weight="700" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">线程之间的数据交换</text>
+<text x="370" y="181" text-anchor="middle" font-size="14" font-weight="400" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">分块乘法 · 数组归约</text>
+<path d="M370 198 L370 242" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<text x="381" y="225" text-anchor="start" font-size="14" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">确定同步范围</text>
+<rect x="259" y="246" width="222" height="68" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="370" y="273" text-anchor="middle" font-size="18" font-weight="700" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">参与协作的线程</text>
+<text x="370" y="297" text-anchor="middle" font-size="14" font-weight="400" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">warp 交换 · block 屏障</text>
+<path d="M370 314 L370 358" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<text x="381" y="341" text-anchor="start" font-size="14" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">合并部分和或复用</text>
+<rect x="259" y="362" width="222" height="68" fill="#fae8e1" stroke="none" rx="5"/>
+<text x="370" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#b63d31" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">保存局部结果</text>
+<text x="370" y="413" text-anchor="middle" font-size="14" font-weight="400" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">共享 tile · 多轮归约</text>
+<text x="370" y="458" text-anchor="middle" font-size="15" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">线程 (3,3) 搬来乘数 2</text>
+<path d="M370 471 V493 H370" stroke="#586560" fill="none" stroke-width="1.5" />
+<rect x="499" y="130" width="222" height="68" fill="#eef1eb" stroke="none" rx="5"/>
+<text x="610" y="157" text-anchor="middle" font-size="18" font-weight="700" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">缓冲区的使用区间</text>
+<text x="610" y="181" text-anchor="middle" font-size="14" font-weight="400" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">上传 · 计算 · 下载</text>
+<path d="M610 198 L610 242" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<text x="621" y="225" text-anchor="start" font-size="14" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">等待最后一次访问</text>
+<rect x="499" y="246" width="222" height="68" fill="#e2f0eb" stroke="none" rx="5"/>
+<text x="610" y="273" text-anchor="middle" font-size="18" font-weight="700" fill="#17665c" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">完成的先后顺序</text>
+<text x="610" y="297" text-anchor="middle" font-size="14" font-weight="400" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">Stream · Event</text>
+<path d="M610 314 L610 358" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<text x="621" y="341" text-anchor="start" font-size="14" font-weight="400" fill="#586560" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">决定何时覆盖</text>
+<rect x="499" y="362" width="222" height="68" fill="#fae8e1" stroke="none" rx="5"/>
+<text x="610" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#b63d31" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">复用或省去缓冲区</text>
+<text x="610" y="413" text-anchor="middle" font-size="14" font-weight="400" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">双缓冲 · 算子融合</text>
+<text x="610" y="458" text-anchor="middle" font-size="15" font-weight="600" fill="#212a27" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">CPU 等 Y 拷回后再读</text>
+<path d="M610 471 V493 H370" stroke="#586560" fill="none" stroke-width="1.5" />
+<path d="M370 493 L370 517" stroke="#586560" fill="none" stroke-width="1.6" marker-end="url(#m0)"/>
+<rect x="45" y="520" width="650" height="80" fill="#212a27" stroke="none" rx="5"/>
+<text x="370" y="551" text-anchor="middle" font-size="19" font-weight="700" fill="#fffefa" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">验证计算结果，再量完整操作的耗时</text>
+<text x="370" y="579" text-anchor="middle" font-size="15" font-weight="400" fill="#dae5dc" font-family="Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">对照三组输入    /    转置改变访问分布    /    融合减少临时读写</text>
+</svg>
